@@ -1,0 +1,3111 @@
+handle: default
+linkTypes:
+  -
+    __assoc__:
+      0:
+        - type
+        - verbb\hyper\links\Asset
+      1:
+        - label
+        - Asset
+      2:
+        - handle
+        - asset
+      3:
+        - enabled
+        - false
+      4:
+        - isCustom
+        - false
+      5:
+        - layoutUid
+        - b371f33f-5f50-4d16-8fed-c2c572b292ce
+      6:
+        - layoutConfig
+        -
+          __assoc__:
+            0:
+              - tabs
+              -
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Content
+                    1:
+                      - uid
+                      - 6dbe8680-664a-4c1d-8673-a49d61238ac7
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkField
+                            1:
+                              - attribute
+                              - linkValue
+                            4:
+                              - mandatory
+                              - false
+                            5:
+                              - requirable
+                              - true
+                            7:
+                              - autocomplete
+                              - false
+                            12:
+                              - autofocus
+                              - false
+                            13:
+                              - autocorrect
+                              - true
+                            14:
+                              - autocapitalize
+                              - true
+                            15:
+                              - disabled
+                              - false
+                            16:
+                              - readonly
+                              - false
+                            27:
+                              - translatable
+                              - false
+                            32:
+                              - required
+                              - false
+                            33:
+                              - width
+                              - 50
+                            35:
+                              - uid
+                              - bb25eae6-380b-427f-be2f-cc8ad5f4e280
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTextField
+                            1:
+                              - attribute
+                              - linkText
+                            2:
+                              - requirable
+                              - true
+                            5:
+                              - autocomplete
+                              - false
+                            10:
+                              - autofocus
+                              - false
+                            11:
+                              - autocorrect
+                              - true
+                            12:
+                              - autocapitalize
+                              - true
+                            13:
+                              - disabled
+                              - false
+                            14:
+                              - readonly
+                              - false
+                            16:
+                              - placeholder
+                              - 'e.g. Read more'
+                            20:
+                              - mandatory
+                              - false
+                            26:
+                              - translatable
+                              - false
+                            31:
+                              - required
+                              - false
+                            32:
+                              - width
+                              - 50
+                            34:
+                              - uid
+                              - 6682e383-3c0b-4e7e-b221-5c2e11c7702e
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Advanced
+                    1:
+                      - uid
+                      - 69152c53-c283-4b03-b353-a3799ad84363
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTitleField
+                            1:
+                              - attribute
+                              - linkTitle
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 4184a7a6-854e-43b5-bf25-481ab58d03e9
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\ClassesField
+                            1:
+                              - attribute
+                              - classes
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 761922f6-b879-40a5-96ba-c89f3423af6b
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\CustomAttributesField
+                            1:
+                              - attribute
+                              - customAttributes
+                            2:
+                              - requirable
+                              - true
+                            3:
+                              - mandatory
+                              - false
+                            9:
+                              - translatable
+                              - false
+                            14:
+                              - required
+                              - false
+                            15:
+                              - width
+                              - 100
+                            17:
+                              - uid
+                              - 514408b6-3f76-46d0-8f5e-d331a3fc1ec9
+            4:
+              - cardThumbAlignment
+              - end
+      7:
+        - sources
+        - '*'
+      9:
+        - showSiteMenu
+        - true
+      10:
+        - allowElementsWithoutUri
+        - false
+      11:
+        - limitSourcesToSectionsWithUri
+        - false
+  -
+    __assoc__:
+      0:
+        - type
+        - verbb\hyper\links\Category
+      1:
+        - label
+        - Category
+      2:
+        - handle
+        - category
+      3:
+        - enabled
+        - true
+      4:
+        - isCustom
+        - false
+      5:
+        - layoutUid
+        - 0cda5cb0-3ce1-467b-a9fd-22fb9d0c05ed
+      6:
+        - layoutConfig
+        -
+          __assoc__:
+            0:
+              - tabs
+              -
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Content
+                    1:
+                      - uid
+                      - 8305a738-815d-43e9-9eb3-dc5330386bc6
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkField
+                            1:
+                              - attribute
+                              - linkValue
+                            4:
+                              - mandatory
+                              - false
+                            5:
+                              - requirable
+                              - true
+                            7:
+                              - autocomplete
+                              - false
+                            12:
+                              - autofocus
+                              - false
+                            13:
+                              - autocorrect
+                              - true
+                            14:
+                              - autocapitalize
+                              - true
+                            15:
+                              - disabled
+                              - false
+                            16:
+                              - readonly
+                              - false
+                            27:
+                              - translatable
+                              - false
+                            32:
+                              - required
+                              - false
+                            33:
+                              - width
+                              - 50
+                            35:
+                              - uid
+                              - edb283b2-33ea-432e-9f4d-e5ce2cb83b13
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTextField
+                            1:
+                              - attribute
+                              - linkText
+                            2:
+                              - requirable
+                              - true
+                            5:
+                              - autocomplete
+                              - false
+                            10:
+                              - autofocus
+                              - false
+                            11:
+                              - autocorrect
+                              - true
+                            12:
+                              - autocapitalize
+                              - true
+                            13:
+                              - disabled
+                              - false
+                            14:
+                              - readonly
+                              - false
+                            16:
+                              - placeholder
+                              - 'e.g. Read more'
+                            20:
+                              - mandatory
+                              - false
+                            26:
+                              - translatable
+                              - false
+                            31:
+                              - required
+                              - false
+                            32:
+                              - width
+                              - 50
+                            34:
+                              - uid
+                              - 32cd93e5-bdf9-4ed4-916c-adc87dd3ba7b
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Advanced
+                    1:
+                      - uid
+                      - 1ad04590-5627-4301-a8c4-59af6302aa9c
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTitleField
+                            1:
+                              - attribute
+                              - linkTitle
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 925853a3-d0af-4448-af7a-e69571dafc07
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\ClassesField
+                            1:
+                              - attribute
+                              - classes
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 635e8cac-a554-41de-b5b1-c6fda4cf6f7a
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\CustomAttributesField
+                            1:
+                              - attribute
+                              - customAttributes
+                            2:
+                              - requirable
+                              - true
+                            3:
+                              - mandatory
+                              - false
+                            9:
+                              - translatable
+                              - false
+                            14:
+                              - required
+                              - false
+                            15:
+                              - width
+                              - 100
+                            17:
+                              - uid
+                              - 12a8dcfa-f0f5-44af-8003-58cf2229ba1e
+            4:
+              - cardThumbAlignment
+              - end
+      7:
+        - sources
+        - '*'
+      9:
+        - showSiteMenu
+        - true
+      10:
+        - allowElementsWithoutUri
+        - false
+      11:
+        - limitSourcesToSectionsWithUri
+        - false
+  -
+    __assoc__:
+      -
+        - type
+        - verbb\hyper\links\Custom
+      -
+        - label
+        - Custom
+      -
+        - handle
+        - custom
+      -
+        - enabled
+        - false
+      -
+        - isCustom
+        - false
+      -
+        - layoutUid
+        - 08c78335-b5f2-4a5b-817e-7400daabaf13
+      -
+        - layoutConfig
+        -
+          __assoc__:
+            0:
+              - tabs
+              -
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Content
+                    1:
+                      - uid
+                      - d3bb3efa-2215-4c58-b8d9-d34a762c371b
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkField
+                            1:
+                              - attribute
+                              - linkValue
+                            4:
+                              - mandatory
+                              - false
+                            5:
+                              - requirable
+                              - true
+                            7:
+                              - autocomplete
+                              - false
+                            12:
+                              - autofocus
+                              - false
+                            13:
+                              - autocorrect
+                              - true
+                            14:
+                              - autocapitalize
+                              - true
+                            15:
+                              - disabled
+                              - false
+                            16:
+                              - readonly
+                              - false
+                            27:
+                              - translatable
+                              - false
+                            32:
+                              - required
+                              - false
+                            33:
+                              - width
+                              - 50
+                            35:
+                              - uid
+                              - caa2cb6e-3aa8-4925-b76e-63040e538656
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTextField
+                            1:
+                              - attribute
+                              - linkText
+                            2:
+                              - requirable
+                              - true
+                            5:
+                              - autocomplete
+                              - false
+                            10:
+                              - autofocus
+                              - false
+                            11:
+                              - autocorrect
+                              - true
+                            12:
+                              - autocapitalize
+                              - true
+                            13:
+                              - disabled
+                              - false
+                            14:
+                              - readonly
+                              - false
+                            16:
+                              - placeholder
+                              - 'e.g. Read more'
+                            20:
+                              - mandatory
+                              - false
+                            26:
+                              - translatable
+                              - false
+                            31:
+                              - required
+                              - false
+                            32:
+                              - width
+                              - 50
+                            34:
+                              - uid
+                              - 7a932215-2274-4cd5-ac20-d9a7565cce5b
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Advanced
+                    1:
+                      - uid
+                      - ffb4fd48-03da-4319-84d0-58a5e094aebc
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTitleField
+                            1:
+                              - attribute
+                              - linkTitle
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 36588d31-15b9-4a6a-b0a3-44de8bea427f
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\ClassesField
+                            1:
+                              - attribute
+                              - classes
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - ca00ce77-b139-4c6d-8be0-33f7d59bc504
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\CustomAttributesField
+                            1:
+                              - attribute
+                              - customAttributes
+                            2:
+                              - requirable
+                              - true
+                            3:
+                              - mandatory
+                              - false
+                            9:
+                              - translatable
+                              - false
+                            14:
+                              - required
+                              - false
+                            15:
+                              - width
+                              - 100
+                            17:
+                              - uid
+                              - 75bffd1c-2cd1-40a1-ac96-f2cd0283b5ea
+            4:
+              - cardThumbAlignment
+              - end
+  -
+    __assoc__:
+      -
+        - type
+        - verbb\hyper\links\Email
+      -
+        - label
+        - Email
+      -
+        - handle
+        - email
+      -
+        - enabled
+        - true
+      -
+        - isCustom
+        - false
+      -
+        - layoutUid
+        - 180eafe0-bf7d-4a9e-8af4-70eb62e4d3a6
+      -
+        - layoutConfig
+        -
+          __assoc__:
+            0:
+              - tabs
+              -
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Content
+                    1:
+                      - uid
+                      - f4f85214-0773-45fd-9f20-959c00f85a9e
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkField
+                            1:
+                              - attribute
+                              - linkValue
+                            4:
+                              - mandatory
+                              - false
+                            5:
+                              - requirable
+                              - true
+                            7:
+                              - autocomplete
+                              - false
+                            12:
+                              - autofocus
+                              - false
+                            13:
+                              - autocorrect
+                              - true
+                            14:
+                              - autocapitalize
+                              - true
+                            15:
+                              - disabled
+                              - false
+                            16:
+                              - readonly
+                              - false
+                            27:
+                              - translatable
+                              - false
+                            32:
+                              - required
+                              - false
+                            33:
+                              - width
+                              - 50
+                            35:
+                              - uid
+                              - 2788406e-889e-4a2b-999a-3f18b808a8a7
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTextField
+                            1:
+                              - attribute
+                              - linkText
+                            2:
+                              - requirable
+                              - true
+                            5:
+                              - autocomplete
+                              - false
+                            10:
+                              - autofocus
+                              - false
+                            11:
+                              - autocorrect
+                              - true
+                            12:
+                              - autocapitalize
+                              - true
+                            13:
+                              - disabled
+                              - false
+                            14:
+                              - readonly
+                              - false
+                            16:
+                              - placeholder
+                              - 'e.g. Read more'
+                            20:
+                              - mandatory
+                              - false
+                            26:
+                              - translatable
+                              - false
+                            31:
+                              - required
+                              - false
+                            32:
+                              - width
+                              - 50
+                            34:
+                              - uid
+                              - 335f8e0e-cb41-4666-a28f-798a17ad8f7c
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Advanced
+                    1:
+                      - uid
+                      - c53007f5-1628-4b1a-a3af-f69796150899
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTitleField
+                            1:
+                              - attribute
+                              - linkTitle
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - fa9a4e35-713e-401a-ad0d-577844112ab1
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\ClassesField
+                            1:
+                              - attribute
+                              - classes
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - d6a60c8c-2db5-4db9-8bdc-8e93770eca46
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\CustomAttributesField
+                            1:
+                              - attribute
+                              - customAttributes
+                            2:
+                              - requirable
+                              - true
+                            3:
+                              - mandatory
+                              - false
+                            9:
+                              - translatable
+                              - false
+                            14:
+                              - required
+                              - false
+                            15:
+                              - width
+                              - 100
+                            17:
+                              - uid
+                              - 30e440b7-e6b4-46dc-a8e9-5efc2cf4f813
+            4:
+              - cardThumbAlignment
+              - end
+  -
+    __assoc__:
+      -
+        - type
+        - verbb\hyper\links\Embed
+      -
+        - label
+        - Embed
+      -
+        - handle
+        - embed
+      -
+        - enabled
+        - false
+      -
+        - isCustom
+        - false
+      -
+        - layoutUid
+        - 66821344-5d8f-4f1c-921a-5f7868bdfccd
+      -
+        - layoutConfig
+        -
+          __assoc__:
+            0:
+              - tabs
+              -
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Content
+                    1:
+                      - uid
+                      - 93a16ce6-ca2f-4d37-8cef-20b3e419f9fc
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkField
+                            1:
+                              - attribute
+                              - linkValue
+                            4:
+                              - mandatory
+                              - false
+                            5:
+                              - requirable
+                              - true
+                            7:
+                              - autocomplete
+                              - false
+                            12:
+                              - autofocus
+                              - false
+                            13:
+                              - autocorrect
+                              - true
+                            14:
+                              - autocapitalize
+                              - true
+                            15:
+                              - disabled
+                              - false
+                            16:
+                              - readonly
+                              - false
+                            27:
+                              - translatable
+                              - false
+                            32:
+                              - required
+                              - false
+                            33:
+                              - width
+                              - 50
+                            35:
+                              - uid
+                              - 5500f816-fd97-4f9b-bd05-b9d745ab0c40
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTextField
+                            1:
+                              - attribute
+                              - linkText
+                            2:
+                              - requirable
+                              - true
+                            5:
+                              - autocomplete
+                              - false
+                            10:
+                              - autofocus
+                              - false
+                            11:
+                              - autocorrect
+                              - true
+                            12:
+                              - autocapitalize
+                              - true
+                            13:
+                              - disabled
+                              - false
+                            14:
+                              - readonly
+                              - false
+                            16:
+                              - placeholder
+                              - 'e.g. Read more'
+                            20:
+                              - mandatory
+                              - false
+                            26:
+                              - translatable
+                              - false
+                            31:
+                              - required
+                              - false
+                            32:
+                              - width
+                              - 50
+                            34:
+                              - uid
+                              - 13558985-d135-46b9-b0c9-57892ddd1dd2
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Advanced
+                    1:
+                      - uid
+                      - 2ebdf8b8-6ab8-4f7f-9a14-619d221364bb
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTitleField
+                            1:
+                              - attribute
+                              - linkTitle
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 4dbed5a3-c044-4300-9bc1-8d974c6f88c9
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\ClassesField
+                            1:
+                              - attribute
+                              - classes
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 4b1e090b-ec4a-4065-835f-0569049b14dc
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\CustomAttributesField
+                            1:
+                              - attribute
+                              - customAttributes
+                            2:
+                              - requirable
+                              - true
+                            3:
+                              - mandatory
+                              - false
+                            9:
+                              - translatable
+                              - false
+                            14:
+                              - required
+                              - false
+                            15:
+                              - width
+                              - 100
+                            17:
+                              - uid
+                              - 77bb3339-fc18-447d-b338-e42c5e66fe50
+            4:
+              - cardThumbAlignment
+              - end
+  -
+    __assoc__:
+      0:
+        - type
+        - verbb\hyper\links\Entry
+      1:
+        - label
+        - Entry
+      2:
+        - handle
+        - entry
+      3:
+        - enabled
+        - true
+      4:
+        - isCustom
+        - false
+      5:
+        - layoutUid
+        - 9dc1e518-48a6-4aaf-88dd-a027ffe9418a
+      6:
+        - layoutConfig
+        -
+          __assoc__:
+            0:
+              - tabs
+              -
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Content
+                    1:
+                      - uid
+                      - 2c33b120-f003-4899-9c1e-3cb5ba4d5946
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkField
+                            1:
+                              - attribute
+                              - linkValue
+                            4:
+                              - mandatory
+                              - false
+                            5:
+                              - requirable
+                              - true
+                            7:
+                              - autocomplete
+                              - false
+                            12:
+                              - autofocus
+                              - false
+                            13:
+                              - autocorrect
+                              - true
+                            14:
+                              - autocapitalize
+                              - true
+                            15:
+                              - disabled
+                              - false
+                            16:
+                              - readonly
+                              - false
+                            27:
+                              - translatable
+                              - false
+                            32:
+                              - required
+                              - false
+                            33:
+                              - width
+                              - 50
+                            35:
+                              - uid
+                              - 37ce8921-ae5b-4163-95a5-8ae807fd6492
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTextField
+                            1:
+                              - attribute
+                              - linkText
+                            2:
+                              - requirable
+                              - true
+                            5:
+                              - autocomplete
+                              - false
+                            10:
+                              - autofocus
+                              - false
+                            11:
+                              - autocorrect
+                              - true
+                            12:
+                              - autocapitalize
+                              - true
+                            13:
+                              - disabled
+                              - false
+                            14:
+                              - readonly
+                              - false
+                            16:
+                              - placeholder
+                              - 'e.g. Read more'
+                            20:
+                              - mandatory
+                              - false
+                            26:
+                              - translatable
+                              - false
+                            31:
+                              - required
+                              - false
+                            32:
+                              - width
+                              - 50
+                            34:
+                              - uid
+                              - 91a67a1a-09f0-414f-823d-e6c6a28b5012
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Advanced
+                    1:
+                      - uid
+                      - 60574f79-ff6c-45b7-ab17-a2d0825902ec
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTitleField
+                            1:
+                              - attribute
+                              - linkTitle
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 66ee4ebc-f3ba-4b00-af9e-70d815aec4ce
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\ClassesField
+                            1:
+                              - attribute
+                              - classes
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 97c0a603-d839-4e27-a9c6-88b0c0710585
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\CustomAttributesField
+                            1:
+                              - attribute
+                              - customAttributes
+                            2:
+                              - requirable
+                              - true
+                            3:
+                              - mandatory
+                              - false
+                            9:
+                              - translatable
+                              - false
+                            14:
+                              - required
+                              - false
+                            15:
+                              - width
+                              - 100
+                            17:
+                              - uid
+                              - 07225d8d-fadc-4be6-b743-e51fc796a2b6
+            4:
+              - cardThumbAlignment
+              - end
+      7:
+        - sources
+        - '*'
+      9:
+        - showSiteMenu
+        - true
+      10:
+        - allowElementsWithoutUri
+        - false
+      11:
+        - limitSourcesToSectionsWithUri
+        - false
+  -
+    __assoc__:
+      0:
+        - type
+        - verbb\hyper\links\FormieForm
+      1:
+        - label
+        - Form
+      2:
+        - handle
+        - formieForm
+      3:
+        - enabled
+        - true
+      4:
+        - isCustom
+        - false
+      5:
+        - layoutUid
+        - da4e68b5-57ca-4b38-8a86-f33f0a659384
+      6:
+        - layoutConfig
+        -
+          __assoc__:
+            0:
+              - tabs
+              -
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Content
+                    1:
+                      - uid
+                      - a775076a-b8a9-48ce-98d2-49ff99e6f96c
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkField
+                            1:
+                              - attribute
+                              - linkValue
+                            4:
+                              - mandatory
+                              - false
+                            5:
+                              - requirable
+                              - true
+                            7:
+                              - autocomplete
+                              - false
+                            12:
+                              - autofocus
+                              - false
+                            13:
+                              - autocorrect
+                              - true
+                            14:
+                              - autocapitalize
+                              - true
+                            15:
+                              - disabled
+                              - false
+                            16:
+                              - readonly
+                              - false
+                            27:
+                              - translatable
+                              - false
+                            32:
+                              - required
+                              - false
+                            33:
+                              - width
+                              - 50
+                            35:
+                              - uid
+                              - 77cf7541-15ab-400b-9c82-147019d5e2d1
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTextField
+                            1:
+                              - attribute
+                              - linkText
+                            2:
+                              - requirable
+                              - true
+                            5:
+                              - autocomplete
+                              - false
+                            10:
+                              - autofocus
+                              - false
+                            11:
+                              - autocorrect
+                              - true
+                            12:
+                              - autocapitalize
+                              - true
+                            13:
+                              - disabled
+                              - false
+                            14:
+                              - readonly
+                              - false
+                            16:
+                              - placeholder
+                              - 'e.g. Read more'
+                            20:
+                              - mandatory
+                              - false
+                            26:
+                              - translatable
+                              - false
+                            31:
+                              - required
+                              - false
+                            32:
+                              - width
+                              - 50
+                            34:
+                              - uid
+                              - b4ac0baf-e78d-49af-99d1-46b0795556c1
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Advanced
+                    1:
+                      - uid
+                      - 1069de88-3b23-4a47-9d6b-f31180ff330a
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTitleField
+                            1:
+                              - attribute
+                              - linkTitle
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 03220c8e-b151-4d2a-8cbb-5ffc5a688a4a
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\ClassesField
+                            1:
+                              - attribute
+                              - classes
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - bd06215f-9284-4967-a39e-f9f7e691f2b3
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\CustomAttributesField
+                            1:
+                              - attribute
+                              - customAttributes
+                            2:
+                              - requirable
+                              - true
+                            3:
+                              - mandatory
+                              - false
+                            9:
+                              - translatable
+                              - false
+                            14:
+                              - required
+                              - false
+                            15:
+                              - width
+                              - 100
+                            17:
+                              - uid
+                              - 172425d8-933a-48a7-8b51-12548a96c4e7
+            4:
+              - cardThumbAlignment
+              - end
+      7:
+        - sources
+        - '*'
+      9:
+        - showSiteMenu
+        - true
+      10:
+        - allowElementsWithoutUri
+        - false
+      11:
+        - limitSourcesToSectionsWithUri
+        - false
+  -
+    __assoc__:
+      -
+        - type
+        - verbb\hyper\links\Passive
+      -
+        - label
+        - Passive
+      -
+        - handle
+        - passive
+      -
+        - enabled
+        - false
+      -
+        - isCustom
+        - false
+      -
+        - layoutUid
+        - a84aea1e-f632-4214-8893-7b76a849350c
+      -
+        - layoutConfig
+        -
+          __assoc__:
+            0:
+              - tabs
+              -
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Content
+                    1:
+                      - uid
+                      - d0204fc1-f6d1-4693-b3c5-54e5c02079b9
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTextField
+                            1:
+                              - attribute
+                              - linkText
+                            2:
+                              - requirable
+                              - true
+                            5:
+                              - autocomplete
+                              - false
+                            10:
+                              - autofocus
+                              - false
+                            11:
+                              - autocorrect
+                              - true
+                            12:
+                              - autocapitalize
+                              - true
+                            13:
+                              - disabled
+                              - false
+                            14:
+                              - readonly
+                              - false
+                            16:
+                              - placeholder
+                              - 'e.g. Read more'
+                            20:
+                              - mandatory
+                              - false
+                            26:
+                              - translatable
+                              - false
+                            31:
+                              - required
+                              - false
+                            32:
+                              - width
+                              - 100
+                            34:
+                              - uid
+                              - fe43fbf8-7b2d-4527-b95e-b193d415e4a8
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Advanced
+                    1:
+                      - uid
+                      - d7472bf0-33af-490a-ac1b-accad734e7b9
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTitleField
+                            1:
+                              - attribute
+                              - linkTitle
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 32973e42-0023-45bf-a988-dd8979f43e29
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\ClassesField
+                            1:
+                              - attribute
+                              - classes
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 769e886a-eec3-49a2-ab24-da48802569f0
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\CustomAttributesField
+                            1:
+                              - attribute
+                              - customAttributes
+                            2:
+                              - requirable
+                              - true
+                            3:
+                              - mandatory
+                              - false
+                            9:
+                              - translatable
+                              - false
+                            14:
+                              - required
+                              - false
+                            15:
+                              - width
+                              - 100
+                            17:
+                              - uid
+                              - 8c9a94c3-aa5c-4047-a1d1-372ad3629052
+            4:
+              - cardThumbAlignment
+              - end
+  -
+    __assoc__:
+      -
+        - type
+        - verbb\hyper\links\Phone
+      -
+        - label
+        - Phone
+      -
+        - handle
+        - phone
+      -
+        - enabled
+        - false
+      -
+        - isCustom
+        - false
+      -
+        - layoutUid
+        - 651cc66d-8ea3-4564-a4dd-a2b79e89f8d2
+      -
+        - layoutConfig
+        -
+          __assoc__:
+            0:
+              - tabs
+              -
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Content
+                    1:
+                      - uid
+                      - 01e2ee2d-0c97-4942-8cd5-d8082f3a3ece
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkField
+                            1:
+                              - attribute
+                              - linkValue
+                            4:
+                              - mandatory
+                              - false
+                            5:
+                              - requirable
+                              - true
+                            7:
+                              - autocomplete
+                              - false
+                            12:
+                              - autofocus
+                              - false
+                            13:
+                              - autocorrect
+                              - true
+                            14:
+                              - autocapitalize
+                              - true
+                            15:
+                              - disabled
+                              - false
+                            16:
+                              - readonly
+                              - false
+                            27:
+                              - translatable
+                              - false
+                            32:
+                              - required
+                              - false
+                            33:
+                              - width
+                              - 50
+                            35:
+                              - uid
+                              - 1076e0bb-69c2-4504-9d02-55ff46b760e4
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTextField
+                            1:
+                              - attribute
+                              - linkText
+                            2:
+                              - requirable
+                              - true
+                            5:
+                              - autocomplete
+                              - false
+                            10:
+                              - autofocus
+                              - false
+                            11:
+                              - autocorrect
+                              - true
+                            12:
+                              - autocapitalize
+                              - true
+                            13:
+                              - disabled
+                              - false
+                            14:
+                              - readonly
+                              - false
+                            16:
+                              - placeholder
+                              - 'e.g. Read more'
+                            20:
+                              - mandatory
+                              - false
+                            26:
+                              - translatable
+                              - false
+                            31:
+                              - required
+                              - false
+                            32:
+                              - width
+                              - 50
+                            34:
+                              - uid
+                              - 0160bb7c-5a54-4d44-8893-beba65dc7b91
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Advanced
+                    1:
+                      - uid
+                      - 793454fd-e0c4-4b6f-8158-05c7b59fe322
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTitleField
+                            1:
+                              - attribute
+                              - linkTitle
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - a81c311d-d8b6-4452-a1eb-74be2e0c179e
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\ClassesField
+                            1:
+                              - attribute
+                              - classes
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 1db85d2f-f36e-4cab-a55f-66ccd0872215
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\CustomAttributesField
+                            1:
+                              - attribute
+                              - customAttributes
+                            2:
+                              - requirable
+                              - true
+                            3:
+                              - mandatory
+                              - false
+                            9:
+                              - translatable
+                              - false
+                            14:
+                              - required
+                              - false
+                            15:
+                              - width
+                              - 100
+                            17:
+                              - uid
+                              - 9b3ac661-da9a-4ff0-840f-55506fbc4e53
+            4:
+              - cardThumbAlignment
+              - end
+  -
+    __assoc__:
+      -
+        - type
+        - verbb\hyper\links\Site
+      -
+        - label
+        - Site
+      -
+        - handle
+        - site
+      -
+        - enabled
+        - false
+      -
+        - isCustom
+        - false
+      -
+        - layoutUid
+        - a29282de-5d47-4d0f-b9b9-c259c7b25de3
+      -
+        - layoutConfig
+        -
+          __assoc__:
+            0:
+              - tabs
+              -
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Content
+                    1:
+                      - uid
+                      - 6cb4486d-3204-4b63-b0f9-76b8173d1284
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkField
+                            1:
+                              - attribute
+                              - linkValue
+                            4:
+                              - mandatory
+                              - false
+                            5:
+                              - requirable
+                              - true
+                            7:
+                              - autocomplete
+                              - false
+                            12:
+                              - autofocus
+                              - false
+                            13:
+                              - autocorrect
+                              - true
+                            14:
+                              - autocapitalize
+                              - true
+                            15:
+                              - disabled
+                              - false
+                            16:
+                              - readonly
+                              - false
+                            27:
+                              - translatable
+                              - false
+                            32:
+                              - required
+                              - false
+                            33:
+                              - width
+                              - 50
+                            35:
+                              - uid
+                              - a7ad1b0d-8377-4d25-a523-1f5f3ecd58f7
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTextField
+                            1:
+                              - attribute
+                              - linkText
+                            2:
+                              - requirable
+                              - true
+                            5:
+                              - autocomplete
+                              - false
+                            10:
+                              - autofocus
+                              - false
+                            11:
+                              - autocorrect
+                              - true
+                            12:
+                              - autocapitalize
+                              - true
+                            13:
+                              - disabled
+                              - false
+                            14:
+                              - readonly
+                              - false
+                            16:
+                              - placeholder
+                              - 'e.g. Read more'
+                            20:
+                              - mandatory
+                              - false
+                            26:
+                              - translatable
+                              - false
+                            31:
+                              - required
+                              - false
+                            32:
+                              - width
+                              - 50
+                            34:
+                              - uid
+                              - 22b39f4b-6e0f-4da2-b950-93511cd75dc7
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Advanced
+                    1:
+                      - uid
+                      - 4b69864d-7872-463e-a8b2-8456a5ff8697
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTitleField
+                            1:
+                              - attribute
+                              - linkTitle
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - a0f827a4-9168-4d5e-89ad-6452f1e8bdd2
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\ClassesField
+                            1:
+                              - attribute
+                              - classes
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 500129b7-9bfc-4277-82fb-764a23294210
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\CustomAttributesField
+                            1:
+                              - attribute
+                              - customAttributes
+                            2:
+                              - requirable
+                              - true
+                            3:
+                              - mandatory
+                              - false
+                            9:
+                              - translatable
+                              - false
+                            14:
+                              - required
+                              - false
+                            15:
+                              - width
+                              - 100
+                            17:
+                              - uid
+                              - 647f96ba-1fe6-4993-9f1a-3c2bc20a1ee4
+            4:
+              - cardThumbAlignment
+              - end
+      -
+        - sites
+        - '*'
+  -
+    __assoc__:
+      0:
+        - type
+        - verbb\hyper\links\Url
+      1:
+        - label
+        - URL
+      2:
+        - handle
+        - url
+      3:
+        - enabled
+        - true
+      4:
+        - isCustom
+        - false
+      5:
+        - layoutUid
+        - ae6af933-f439-4520-83e3-f615b65cdced
+      6:
+        - layoutConfig
+        -
+          __assoc__:
+            0:
+              - tabs
+              -
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Content
+                    1:
+                      - uid
+                      - b3322956-5c44-43cd-9d8e-99700d1929eb
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkField
+                            1:
+                              - attribute
+                              - linkValue
+                            4:
+                              - mandatory
+                              - false
+                            5:
+                              - requirable
+                              - true
+                            7:
+                              - autocomplete
+                              - false
+                            12:
+                              - autofocus
+                              - false
+                            13:
+                              - autocorrect
+                              - true
+                            14:
+                              - autocapitalize
+                              - true
+                            15:
+                              - disabled
+                              - false
+                            16:
+                              - readonly
+                              - false
+                            27:
+                              - translatable
+                              - false
+                            32:
+                              - required
+                              - false
+                            33:
+                              - width
+                              - 50
+                            35:
+                              - uid
+                              - ffcdba22-4754-4356-ba66-2d9bb7afe0c1
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTextField
+                            1:
+                              - attribute
+                              - linkText
+                            2:
+                              - requirable
+                              - true
+                            5:
+                              - autocomplete
+                              - false
+                            10:
+                              - autofocus
+                              - false
+                            11:
+                              - autocorrect
+                              - true
+                            12:
+                              - autocapitalize
+                              - true
+                            13:
+                              - disabled
+                              - false
+                            14:
+                              - readonly
+                              - false
+                            16:
+                              - placeholder
+                              - 'e.g. Read more'
+                            20:
+                              - mandatory
+                              - false
+                            26:
+                              - translatable
+                              - false
+                            31:
+                              - required
+                              - false
+                            32:
+                              - width
+                              - 50
+                            34:
+                              - uid
+                              - f02bf0d5-815f-4277-b3ca-bfc648cdbc0a
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Advanced
+                    1:
+                      - uid
+                      - 8e1b2207-3356-4a26-9b4d-8a6b435a98ac
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTitleField
+                            1:
+                              - attribute
+                              - linkTitle
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 82f0ee7d-98e8-4380-950d-f4bdfbcc4fc0
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\ClassesField
+                            1:
+                              - attribute
+                              - classes
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 68f500c8-7f66-4255-89ea-e0b675c021bf
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\CustomAttributesField
+                            1:
+                              - attribute
+                              - customAttributes
+                            2:
+                              - requirable
+                              - true
+                            3:
+                              - mandatory
+                              - false
+                            9:
+                              - translatable
+                              - false
+                            14:
+                              - required
+                              - false
+                            15:
+                              - width
+                              - 100
+                            17:
+                              - uid
+                              - 3af123fc-30fa-4bae-97fe-f7032270759f
+            4:
+              - cardThumbAlignment
+              - end
+      9:
+        - fixedLinkValue
+        - false
+  -
+    __assoc__:
+      0:
+        - type
+        - verbb\hyper\links\User
+      1:
+        - label
+        - User
+      2:
+        - handle
+        - user
+      3:
+        - enabled
+        - false
+      4:
+        - isCustom
+        - false
+      5:
+        - layoutUid
+        - 10eed76c-1fe2-4091-bbce-712a5b0986b3
+      6:
+        - layoutConfig
+        -
+          __assoc__:
+            0:
+              - tabs
+              -
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Content
+                    1:
+                      - uid
+                      - 4fba1eda-b506-4522-af12-71045b204f59
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkField
+                            1:
+                              - attribute
+                              - linkValue
+                            4:
+                              - mandatory
+                              - false
+                            5:
+                              - requirable
+                              - true
+                            7:
+                              - autocomplete
+                              - false
+                            12:
+                              - autofocus
+                              - false
+                            13:
+                              - autocorrect
+                              - true
+                            14:
+                              - autocapitalize
+                              - true
+                            15:
+                              - disabled
+                              - false
+                            16:
+                              - readonly
+                              - false
+                            27:
+                              - translatable
+                              - false
+                            32:
+                              - required
+                              - false
+                            33:
+                              - width
+                              - 50
+                            35:
+                              - uid
+                              - 82feba00-31a3-4067-af6f-17a2da4a7ac3
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTextField
+                            1:
+                              - attribute
+                              - linkText
+                            2:
+                              - requirable
+                              - true
+                            5:
+                              - autocomplete
+                              - false
+                            10:
+                              - autofocus
+                              - false
+                            11:
+                              - autocorrect
+                              - true
+                            12:
+                              - autocapitalize
+                              - true
+                            13:
+                              - disabled
+                              - false
+                            14:
+                              - readonly
+                              - false
+                            16:
+                              - placeholder
+                              - 'e.g. Read more'
+                            20:
+                              - mandatory
+                              - false
+                            26:
+                              - translatable
+                              - false
+                            31:
+                              - required
+                              - false
+                            32:
+                              - width
+                              - 50
+                            34:
+                              - uid
+                              - 30e2631c-0645-4a46-bc40-45655b0de746
+                -
+                  __assoc__:
+                    0:
+                      - name
+                      - Advanced
+                    1:
+                      - uid
+                      - 66ae5ee9-40a2-49b9-8409-99aab3990fee
+                    4:
+                      - elements
+                      -
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\LinkTitleField
+                            1:
+                              - attribute
+                              - linkTitle
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - b9969398-0251-4e64-82e6-dce029242661
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\ClassesField
+                            1:
+                              - attribute
+                              - classes
+                            2:
+                              - requirable
+                              - true
+                            4:
+                              - autocomplete
+                              - false
+                            9:
+                              - autofocus
+                              - false
+                            10:
+                              - autocorrect
+                              - true
+                            11:
+                              - autocapitalize
+                              - true
+                            12:
+                              - disabled
+                              - false
+                            13:
+                              - readonly
+                              - false
+                            19:
+                              - mandatory
+                              - false
+                            25:
+                              - translatable
+                              - false
+                            30:
+                              - required
+                              - false
+                            31:
+                              - width
+                              - 100
+                            33:
+                              - uid
+                              - 38e6d952-38db-4658-858c-19c46c4b853a
+                        -
+                          __assoc__:
+                            0:
+                              - type
+                              - verbb\hyper\fieldlayoutelements\CustomAttributesField
+                            1:
+                              - attribute
+                              - customAttributes
+                            2:
+                              - requirable
+                              - true
+                            3:
+                              - mandatory
+                              - false
+                            9:
+                              - translatable
+                              - false
+                            14:
+                              - required
+                              - false
+                            15:
+                              - width
+                              - 100
+                            17:
+                              - uid
+                              - 103f3174-ac34-4c9f-9b77-f414818d9a50
+            4:
+              - cardThumbAlignment
+              - end
+      7:
+        - sources
+        - '*'
+      9:
+        - showSiteMenu
+        - true
+      10:
+        - allowElementsWithoutUri
+        - false
+      11:
+        - limitSourcesToSectionsWithUri
+        - false
+name: Default
+sortOrder: 1
+uid: 7a6fdf34-3571-4d64-8bb9-809d8d2f419e # Default

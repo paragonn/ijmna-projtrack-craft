@@ -4,8 +4,41 @@ instructions: null
 name: 'Info Box Layout'
 searchable: false
 settings:
-  displayAsGraphic: true
-  displayFullwidth: null
+  appearance:
+    __assoc__:
+      -
+        - showLabels
+        - '0'
+      -
+        - labelTooltips
+        - '1'
+      -
+        - size
+        - default
+      -
+        - textColor
+        - ''
+      -
+        - backgroundColor
+        - ''
+      -
+        - borderColor
+        - ''
+      -
+        - selectionColor
+        - ''
+      -
+        - borderWidth
+        - ''
+      -
+        - radius
+        - ''
+  columns: 2
+  customOptions: false
+  iconSize: medium
+  imageFit: contain
+  imageSize: auto
+  optionSource: local
   options:
     -
       __assoc__:
@@ -13,40 +46,93 @@ settings:
           - label
           - 'Layout 1'
         -
-          - showLabel
-          - ''
-        -
           - value
           - layout1
         -
-          - imageUrl
-          - /images/buttonBox/infoBoxLayout/layout1.png
+          - description
+          - ''
         -
-          - imageAlign
-          - left
+          - visualType
+          - image
+        -
+          - icon
+          - ''
+        -
+          - imageUrl
+          - '@buttonboxImages/infoBoxLayout/layout1.png'
+        -
+          - imageAlt
+          - 'Layout 1'
+        -
+          - surfaceValue
+          - ''
+        -
+          - surfaceSecondary
+          - ''
+        -
+          - surfaceAngle
+          - ''
+        -
+          - category
+          - ''
+        -
+          - explanation
+          - ''
         -
           - default
           - '1'
+        -
+          - disabled
+          - ''
     -
       __assoc__:
         -
           - label
           - 'Layout 2'
         -
-          - showLabel
-          - ''
-        -
           - value
           - layout2
         -
-          - imageUrl
-          - /images/buttonBox/infoBoxLayout/layout2.png
+          - description
+          - ''
         -
-          - imageAlign
-          - left
+          - visualType
+          - image
+        -
+          - icon
+          - ''
+        -
+          - imageUrl
+          - '@buttonboxImages/infoBoxLayout/layout2.png'
+        -
+          - imageAlt
+          - 'Layout 2'
+        -
+          - surfaceValue
+          - ''
+        -
+          - surfaceSecondary
+          - ''
+        -
+          - surfaceAngle
+          - ''
+        -
+          - category
+          - ''
+        -
+          - explanation
+          - ''
         -
           - default
           - ''
+        -
+          - disabled
+          - ''
+  presentation: card
+  projectSet: null
+  showClearButton: false
+tip: null
 translationKeyFormat: null
 translationMethod: none
-type: verbb\buttonbox\fields\Buttons
+type: verbb\buttonbox\fields\VisualChoice
+warning: null

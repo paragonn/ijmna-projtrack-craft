@@ -1,4 +1,4 @@
-dateModified: 1795623405
+dateModified: 1796296845
 email:
   fromEmail: noreply@ijmtracker.org
   fromName: 'IJM Progress Tracker'
@@ -82,7 +82,9 @@ meta:
     5fd6e0ca-0596-48d6-b2b3-7efc75f636dd: 'Linear Gradient Background Color' # Linear Gradient Background Color
     6a8efaa8-2ed0-497f-a528-78203c0632ab: 'Hero Image' # Hero Image
     6ae7d75d-cf9a-41db-b14d-a11c5a609f43: Icon # Icon
+    6af9c86b-a541-4166-ab10-d3e96a5e8a6b: Active # Active
     6f38b25f-efca-4db5-b007-cd3fed523fdd: 'Minus Margin Top' # Minus Margin Top
+    7a6fdf34-3571-4d64-8bb9-809d8d2f419e: Default # Default
     7afc8aef-c2ce-4275-ab1d-9a25238e9304: 'Javascript Code' # Javascript Code
     7b26f9bb-9eda-45e3-878a-0530263e4d2b: 'Stacked Cards' # Stacked Cards
     7bc32678-0f69-4111-926c-26e502c0c7fc: '1 Blank at?' # 1 Blank at?
@@ -107,6 +109,7 @@ meta:
     26c9ce02-0df9-486a-90b7-104efcd7f5a8: 'Content Box Color' # Content Box Color
     28ccf5ae-cf72-492b-94c0-edbbbd1f411e: Checklist # Checklist
     28f860da-7e14-4288-a55f-bce3b2856d85: Text # Text
+    30e909c4-9155-4556-9d88-17de862f47c2: Draft # Draft
     33e87fcf-c66c-4fb1-91cd-039f54bde1cf: 'Enable Quote Markers?' # Enable Quote Markers?
     39a76ad9-6746-4fb7-be42-bd92bcd72610: Answers # Answers
     45decbb3-802d-4a8a-9b63-3067d0c45d17: 'Require Login?' # Require Login?
@@ -156,6 +159,7 @@ meta:
     395545e5-c12d-445f-b791-fe195138302c: 'Map Sidebar' # Map Sidebar
     434146a4-9bb6-41fc-8ce9-984ed4921d55: Country # Country
     948968bb-c8d8-4627-aaa9-aa1b20ada200: Hero # Hero
+    2489181c-b0e9-46fd-b447-669114f27693: Archived # Archived
     21102308-0ca8-4b67-8663-daef265f4c60: 'Animation?' # Animation?
     45855582-b74b-4405-9639-34fc6b00d637: 'Add only in Production?' # Add only in Production?
     97532141-63d3-4bec-a94a-313c6e99fefa: 'Button Color' # Button Color
@@ -179,7 +183,6 @@ meta:
     d07b837d-c20e-48d9-ac52-34b7a29fbfcb: 'Container Id' # Container Id
     d1abafe9-7def-492a-8370-693e6103efe8: 'Check List Table' # Check List Table
     d3ab5ad8-585b-43bc-b8ad-c093a04c787f: 'Minus Margin Top (Deprecated)' # Minus Margin Top (Deprecated)
-    d381de9e-9630-4674-827e-b9e59ed8b921: 'Contact Form' # Contact Form
     d5783338-8a9d-4621-8556-71a156306314: Cards # Cards
     dcc4c3a7-d1ad-429a-8db7-6eb780b2d453: 'Dots in group of' # Dots in group of
     dccbbef1-4f06-4d4c-ae48-1cf7043ddc36: 'Alt Logo' # Alt Logo
@@ -203,382 +206,6 @@ meta:
     f53d3737-57cc-49ff-b173-17376ae0c1bf: 'Stat Box' # Stat Box
     fa195a9b-e2f8-4ff9-b875-48e5cce85e25: 'Image Content Layout' # Image Content Layout
     fd3064ce-7808-4f58-bc09-64a40469022d: Casework # Casework
-plugins:
-  _ijm-project-tracker-custom-plugin:
-    edition: standard
-    enabled: true
-    schemaVersion: 1.0.0
-  blitz:
-    edition: standard
-    enabled: false
-    licenseKey: K5V35J4ZRKVXM8RKEH26MY20
-    schemaVersion: 5.12.0
-    settings:
-      apiKey: ''
-      cacheActionRequests: false
-      cacheControlHeader: 'public, s-maxage=31536000, max-age=0'
-      cacheControlHeaderExpired: 'public, s-maxage=5, max-age=0'
-      cacheDuration: null
-      cacheGeneratorSettings:
-        __assoc__:
-          -
-            - concurrency
-            - '3'
-          -
-            - useBasicAuth
-            - ''
-          -
-            - username
-            - ''
-          -
-            - password
-            - ''
-      cacheGeneratorType: putyourlightson\blitz\drivers\generators\HttpGenerator
-      cacheNonHtmlResponses: false
-      cachePurgerSettings:
-        __assoc__:
-          -
-            - zoneIds
-            -
-              __assoc__:
-                -
-                  - af56b8d4-e8df-4952-96c3-24e39909380c # IJM Program Tracker
-                  -
-                    __assoc__:
-                      -
-                        - zoneId
-                        - 0cdd48133f3329ccea70446de6285439
-          -
-            - authenticationMethod
-            - apiToken
-          -
-            - apiToken
-            - $CF_TOKEN
-          -
-            - apiKey
-            - ''
-          -
-            - email
-            - ''
-      cachePurgerType: putyourlightson\blitz\drivers\purgers\CloudflarePurger
-      cacheStorageSettings:
-        __assoc__:
-          -
-            - compressCachedValues
-            - ''
-      cacheStorageType: putyourlightson\blitz\drivers\storage\YiiCacheStorage
-      cachedIncludePathParam: p
-      cachingEnabled: true
-      debug: false
-      defaultCacheControlHeader: no-store
-      deployerType: putyourlightson\blitz\drivers\deployers\DummyDeployer
-      detectSsiEnabled: false
-      driverJobBatchSize: 100
-      driverJobPriority: 100
-      esiEnabled: false
-      excludedQueryStringParams:
-        -
-          __assoc__:
-            -
-              - enabled
-              - '1'
-            -
-              - queryStringParam
-              - gclid
-        -
-          __assoc__:
-            -
-              - enabled
-              - '1'
-            -
-              - queryStringParam
-              - fbclid
-      excludedUriPatterns:
-        -
-          __assoc__:
-            -
-              - enabled
-              - '1'
-            -
-              - uriPattern
-              - 'actions/*'
-        -
-          __assoc__:
-            -
-              - enabled
-              - '1'
-            -
-              - uriPattern
-              - 'dynamic/*'
-        -
-          __assoc__:
-            -
-              - enabled
-              - '1'
-            -
-              - uriPattern
-              - 'forms/*'
-      generatePagesWithQueryStringParams: true
-      hintsEnabled: false
-      includedQueryStringParams:
-        -
-          __assoc__:
-            -
-              - enabled
-              - '1'
-            -
-              - queryStringParam
-              - '.*'
-      includedUriPatterns:
-        -
-          __assoc__:
-            -
-              - enabled
-              - '1'
-            -
-              - uriPattern
-              - 'jurisdictions/*'
-      injectScriptEvent: DOMContentLoaded
-      injectScriptPosition: 3
-      integrations:
-        - putyourlightson\blitz\drivers\integrations\CommerceIntegration
-        - putyourlightson\blitz\drivers\integrations\DatastarIntegration
-        - putyourlightson\blitz\drivers\integrations\SeomaticIntegration
-      maxRetryAttempts: 10
-      maxUriIndexLength: 767
-      maxUriLength: 2048
-      mutexTimeout: 1
-      onlyCacheLowercaseUris: false
-      outputComments: true
-      purgeAssetImagesWhenChanged: true
-      queryStringCaching: 0
-      queueJobTtr: 300
-      refreshCacheAutomaticallyForGlobals: false
-      refreshCacheEnabled: true
-      refreshCacheJobPriority: 10
-      refreshCacheWhenElementMovedInStructure: true
-      refreshCacheWhenElementSavedNotLive: false
-      refreshCacheWhenElementSavedUnchanged: false
-      refreshExpiredCacheAfterVisit: true
-      refreshMode: 0
-      sendPoweredByHeader: false
-      ssiEnabled: false
-      ssiTagFormat: '<!--#include virtual="{uri}" -->'
-      trackElementQueries: true
-      trackElements: true
-  buttonbox:
-    edition: standard
-    enabled: true
-    schemaVersion: 3.0.0
-  ckeditor:
-    edition: standard
-    enabled: true
-    schemaVersion: 5.6.0.0
-  cloudflare:
-    edition: standard
-    enabled: true
-    schemaVersion: 1.0.1
-    settings:
-      apiKey: null
-      apiToken: USk3LPMuoV6z1VSKyizIsP-QBEqXLDuJbnFV2KMB
-      authType: token
-      email: null
-      purgeElements:
-        - craft\elements\Asset
-        - craft\elements\Category
-        - craft\elements\Entry
-      userServiceKey: ''
-      zone: 0cdd48133f3329ccea70446de6285439
-      zoneName: ijmtracker.org
-  cloudflare-r2:
-    edition: standard
-    enabled: true
-    schemaVersion: '1.0'
-  colour-swatches:
-    edition: standard
-    enabled: true
-    schemaVersion: 1.4.3
-  craft-range-slider:
-    edition: standard
-    enabled: true
-    licenseKey: XTK8R84UVOIS7OAIWIRR2JG3
-    schemaVersion: 1.0.0
-  formie:
-    edition: standard
-    enabled: true
-    licenseKey: WIQUZC8QRUXW7HIY5D0Z4905
-    schemaVersion: 3.4.14
-  hyper:
-    edition: standard
-    enabled: true
-    licenseKey: H96AXCHZR4LITRZ62BM6TX0X
-    schemaVersion: 1.0.0
-  icon-picker:
-    edition: standard
-    enabled: true
-    licenseKey: K92IKU3RM8LPX6SIY0BGAD2Y
-    schemaVersion: 1.2.3
-    settings:
-      enableCache: true
-      iconItemSize: 32
-      iconItemSizeLarge: 40
-      iconItemWrapperSize: 56
-      iconItemWrapperSizeLarge: 72
-      iconSetsPath: '@webroot/icons/'
-      iconSetsUrl: '@web/icons/'
-      redactorFieldHandle: ''
-  imager-x-do-spaces-driver:
-    edition: standard
-    enabled: true
-    schemaVersion: 1.0.0
-  keychain:
-    edition: standard
-    enabled: true
-    schemaVersion: 1.0.1
-  matrix-extended:
-    edition: standard
-    enabled: true
-    schemaVersion: 3.1.0
-  minify:
-    edition: standard
-    enabled: true
-    schemaVersion: 1.0.0
-  mix:
-    edition: standard
-    enabled: true
-    schemaVersion: 1.0.0
-  navigation:
-    edition: standard
-    enabled: true
-    licenseKey: 4A9NGKFKTS61WKHQ0RLFS5NF
-    schemaVersion: 2.1.2
-  neo:
-    edition: standard
-    enabled: true
-    licenseKey: 8NBR5V21CE3HK6A4K8927WNJ
-    schemaVersion: 5.1.0.1
-  nocache:
-    edition: standard
-    enabled: true
-    schemaVersion: 1.0.0
-  oembed:
-    edition: standard
-    enabled: true
-    schemaVersion: 1.0.1
-  postmark:
-    edition: standard
-    enabled: true
-    schemaVersion: 2.0.1
-  saml-sp:
-    edition: standard
-    enabled: true
-    licenseKey: YTKZ506RHWUCO2P2AHUNP4O7
-    schemaVersion: 2.1.0
-    settings:
-      autoCreateGroups: true
-      createUser: true
-      enableCpLoginButtons: true
-      enableUsers: true
-      encodeRelayState: true
-      endpointPrefix: sso
-      entityId: $SSO_ENTITY_ID
-      groupAttributeNames:
-        - groups
-      mergeExistingGroups: true
-      mergeLocalUsers: true
-      nameIdAttributeOverride: null
-      relayStateOverrideParam: RelayState
-      requireAssertionToBeSigned: true
-      requireResponseToBeSigned: false
-      responseAttributeMap:
-        __assoc__:
-          -
-            - 'http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress'
-            - email
-          -
-            - 'http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname'
-            - firstName
-          -
-            - 'http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname'
-            - lastName
-          -
-            - email
-            - email
-          -
-            - firstName
-            - firstName
-          -
-            - lastName
-            - lastName
-      signAuthnRequest: true
-      sloDestroySpecifiedSessions: false
-      syncGroups: true
-      wantsSignedAssertions: true
-  seomatic:
-    edition: standard
-    enabled: true
-    licenseKey: MM9T4KW8F4JJN4FVAEDW37MZ
-    schemaVersion: 3.0.13
-    settings:
-      addHrefLang: true
-      addPaginatedHreflang: true
-      addXDefaultHrefLang: true
-      alwaysIncludeCanonicalUrls: false
-      cpTitlePrefix: '⚙ '
-      cspNonce: ''
-      cspScriptSrcPolicies:
-        -
-          __assoc__:
-            -
-              - policy
-              - "'self'"
-      devModeCpTitlePrefix: '&#x1f6a7;⚙ '
-      devModeTitlePrefix: ''
-      displayAnalysisSidebar: true
-      displayPreviewSidebar: true
-      enableDebugToolbarPanel: true
-      enableJsonLdEndpoint: false
-      enableMetaContainerEndpoint: false
-      enableSeoFileLinkEndpoint: false
-      environment: live
-      excludeNonCanonicalUrls: false
-      generatorEnabled: false
-      headersEnabled: false
-      includeHomepageInBreadcrumbs: true
-      lowercaseCanonicalUrl: true
-      manuallySetEnvironment: false
-      maxDescriptionLength: 155
-      maxTitleLength: 70
-      metaCacheDuration: 0
-      pluginName: SEOmatic
-      regenerateSitemapsAutomatically: true
-      renderEnabled: true
-      separatorChar: '|'
-      sidebarDisplayPreviewTypes:
-        - google
-        - twitter
-        - facebook
-      siteGroupsSeparate: true
-      siteUrlOverride: ''
-      sitemapsEnabled: false
-      socialMediaPreviewTarget: true
-      submitSitemaps: true
-      truncateDescriptionTags: true
-      truncateTitleTags: true
-      xDefaultSite: 0
-  simplemap:
-    edition: lite
-    enabled: true
-    schemaVersion: 3.4.2
-  super-dynamic-fields:
-    edition: standard
-    enabled: true
-    licenseKey: MZE883HWLAI6YMOU1JFLIX72
-    schemaVersion: 5.0.1
-  twig-perversion:
-    edition: standard
-    enabled: true
-    schemaVersion: 1.0.0
 system:
   edition: pro
   live: true
