@@ -1,4 +1,4 @@
-dateModified: 1796296845
+dateModified: 1796300318
 email:
   fromEmail: noreply@ijmtracker.org
   fromName: 'IJM Progress Tracker'
@@ -82,7 +82,6 @@ meta:
     5fd6e0ca-0596-48d6-b2b3-7efc75f636dd: 'Linear Gradient Background Color' # Linear Gradient Background Color
     6a8efaa8-2ed0-497f-a528-78203c0632ab: 'Hero Image' # Hero Image
     6ae7d75d-cf9a-41db-b14d-a11c5a609f43: Icon # Icon
-    6af9c86b-a541-4166-ab10-d3e96a5e8a6b: Active # Active
     6f38b25f-efca-4db5-b007-cd3fed523fdd: 'Minus Margin Top' # Minus Margin Top
     7a6fdf34-3571-4d64-8bb9-809d8d2f419e: Default # Default
     7afc8aef-c2ce-4275-ab1d-9a25238e9304: 'Javascript Code' # Javascript Code
@@ -109,7 +108,6 @@ meta:
     26c9ce02-0df9-486a-90b7-104efcd7f5a8: 'Content Box Color' # Content Box Color
     28ccf5ae-cf72-492b-94c0-edbbbd1f411e: Checklist # Checklist
     28f860da-7e14-4288-a55f-bce3b2856d85: Text # Text
-    30e909c4-9155-4556-9d88-17de862f47c2: Draft # Draft
     33e87fcf-c66c-4fb1-91cd-039f54bde1cf: 'Enable Quote Markers?' # Enable Quote Markers?
     39a76ad9-6746-4fb7-be42-bd92bcd72610: Answers # Answers
     45decbb3-802d-4a8a-9b63-3067d0c45d17: 'Require Login?' # Require Login?
@@ -159,7 +157,6 @@ meta:
     395545e5-c12d-445f-b791-fe195138302c: 'Map Sidebar' # Map Sidebar
     434146a4-9bb6-41fc-8ce9-984ed4921d55: Country # Country
     948968bb-c8d8-4627-aaa9-aa1b20ada200: Hero # Hero
-    2489181c-b0e9-46fd-b447-669114f27693: Archived # Archived
     21102308-0ca8-4b67-8663-daef265f4c60: 'Animation?' # Animation?
     45855582-b74b-4405-9639-34fc6b00d637: 'Add only in Production?' # Add only in Production?
     97532141-63d3-4bec-a94a-313c6e99fefa: 'Button Color' # Button Color
@@ -192,7 +189,6 @@ meta:
     e671a976-5fd4-4e36-a257-592286dfcf78: 'Image Position' # Image Position
     e9322ff0-91a2-4b27-9c44-ac0b405460c2: 'Nav Links' # Nav Links
     e434669f-dd5f-4232-88ef-7a3b8c37b4dc: Column # Column
-    ea3ff1c6-5aea-4ffe-8849-124fd7287995: New # New
     ec8cf3c5-a3d4-4c87-9c99-6807bee72059: 'Two Columns' # Two Columns
     eee2fdf4-ec2b-4027-9fcc-24d1b1bbb284: 'Global Heading Text Size' # Global Heading Text Size
     ef7dff82-7ddc-453d-b03e-6b90683f02bd: 'Font Weight' # Font Weight
