@@ -182,7 +182,9 @@ async function performMagic(params)
                         id,
                         title,
                         uri,
-                        stage(label: true),
+                        stage {
+                            label
+                        },
                         address {
                             lat,
                             lng,
@@ -216,7 +218,7 @@ async function performMagic(params)
     })
     .then(response => response.json());
 
-console.log("Query:", `query fetchJurisdictionsTrackingData($stage: [QueryArgument], $categories: [CategoryCriteriaInput]) {
+console.log("Query:", `query fetchJurisdictionsTrackingData($stage: [QueryArgument], $categories: [CategoryRelationCriteriaInput]) {
     entryCount(section: "jurisdictions", stage: $stage, relatedToCategories:$categories)
     categoriesForStage: entries(section: "jurisdictions", stage: $stage) {
         ... on jurisdictions_Entry {
@@ -237,7 +239,9 @@ console.log("Query:", `query fetchJurisdictionsTrackingData($stage: [QueryArgume
             id,
             title,
             uri,
-            stage(label: true),
+            stage {
+                label
+            },
             address {
                 lat,
                 lng,
@@ -723,6 +727,7 @@ function createMarkerPopup(item) {
     let image = JSON.parse(item.image);
     let country = JSON.parse(item.country);
     let casework = JSON.parse(item.casework);
+    let stage = JSON.parse(item.stage);
     // let address = JSON.parse(item.address);
     let card = `<div class="flex flex-col bg-blue-800 w-[250px] sm:!grid sm:!grid-cols-7 sm:!w-full">`;
         if(image && image.length) {
@@ -733,7 +738,7 @@ function createMarkerPopup(item) {
 
         card += `<div class="py-5 pl-5 pr-12 text-white relative sm:col-span-5">
             <h3 class="text-2xl md:text-3xl mt-2 font-Baskervville">${item.title}</h3>
-            <p class="mt-4 text-base uppercase">STAGE: ${item.stage}</p>
+            <p class="mt-4 text-base uppercase">STAGE: ${stage.label}</p>
             ${casework && casework.length > 0 ? `<p class="text-blue-500 text-base">Impact Area: ${casework.map(c => c.title).join(", ")}</p>` : ''}
             <div class="absolute right-4 bottom-4">
                 <a target="_blank" href="/${item.uri}" class="text-white hover:text-blue-500 transition-all duration-300">

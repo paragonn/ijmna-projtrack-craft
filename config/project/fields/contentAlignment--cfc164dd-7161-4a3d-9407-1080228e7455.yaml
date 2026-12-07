@@ -4,8 +4,41 @@ instructions: null
 name: 'Content Alignment'
 searchable: false
 settings:
-  displayAsGraphic: true
-  displayFullwidth: null
+  appearance:
+    __assoc__:
+      -
+        - showLabels
+        - '0'
+      -
+        - labelTooltips
+        - '1'
+      -
+        - size
+        - default
+      -
+        - textColor
+        - ''
+      -
+        - backgroundColor
+        - ''
+      -
+        - borderColor
+        - ''
+      -
+        - selectionColor
+        - ''
+      -
+        - borderWidth
+        - ''
+      -
+        - radius
+        - ''
+  columns: 3
+  customOptions: false
+  iconSize: medium
+  imageFit: cover
+  imageSize: auto
+  optionSource: local
   options:
     -
       __assoc__:
@@ -13,19 +46,43 @@ settings:
           - label
           - Left
         -
-          - showLabel
-          - ''
-        -
           - value
           - left
+        -
+          - description
+          - ''
+        -
+          - visualType
+          - icon
+        -
+          - icon
+          - align-left
         -
           - imageUrl
           - /images/buttonBox/alignment/left.png
         -
-          - imageAlign
-          - left
+          - imageAlt
+          - Left
+        -
+          - surfaceValue
+          - ''
+        -
+          - surfaceSecondary
+          - ''
+        -
+          - surfaceAngle
+          - ''
+        -
+          - category
+          - ''
+        -
+          - explanation
+          - ''
         -
           - default
+          - ''
+        -
+          - disabled
           - ''
     -
       __assoc__:
@@ -33,19 +90,43 @@ settings:
           - label
           - Center
         -
-          - showLabel
-          - ''
-        -
           - value
           - center
+        -
+          - description
+          - ''
+        -
+          - visualType
+          - icon
+        -
+          - icon
+          - align-center
         -
           - imageUrl
           - /images/buttonBox/alignment/center.png
         -
-          - imageAlign
-          - left
+          - imageAlt
+          - Center
+        -
+          - surfaceValue
+          - ''
+        -
+          - surfaceSecondary
+          - ''
+        -
+          - surfaceAngle
+          - ''
+        -
+          - category
+          - ''
+        -
+          - explanation
+          - ''
         -
           - default
+          - ''
+        -
+          - disabled
           - ''
     -
       __assoc__:
@@ -53,20 +134,49 @@ settings:
           - label
           - Right
         -
-          - showLabel
-          - ''
-        -
           - value
           - right
+        -
+          - description
+          - ''
+        -
+          - visualType
+          - icon
+        -
+          - icon
+          - align-right
         -
           - imageUrl
           - /images/buttonBox/alignment/right.png
         -
-          - imageAlign
-          - left
+          - imageAlt
+          - Right
+        -
+          - surfaceValue
+          - ''
+        -
+          - surfaceSecondary
+          - ''
+        -
+          - surfaceAngle
+          - ''
+        -
+          - category
+          - ''
+        -
+          - explanation
+          - ''
         -
           - default
           - ''
+        -
+          - disabled
+          - ''
+  presentation: segmented
+  projectSet: null
+  showClearButton: false
+tip: null
 translationKeyFormat: null
 translationMethod: none
-type: verbb\buttonbox\fields\Buttons
+type: verbb\buttonbox\fields\VisualChoice
+warning: null

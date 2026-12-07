@@ -1,5 +1,6 @@
 {% import "_/includes/macros" as render %}
 
+{% if button %}
 {% if (not buttonColor|length) or (background == buttonColor) or (background == 'none' and buttonColor == 'white') %}
     {% set background = background|default("none") %}
     {% switch background %}
@@ -70,7 +71,7 @@
     ]
 }) %}
 
-{% if not button.isEmpty() and button.getType() == 'asset' and (button.getElement().extension == 'pdf' or button.getElement().extension == 'doc') %}
+{% if button.handle == 'asset' and (button.getElement().extension == 'pdf' or button.getElement().extension == 'doc') %}
     {% set attributes = attributes.merge({
         target: "_blank",
         rel: "noopener"
@@ -100,25 +101,24 @@
     {% endfor %}
 {% endif %}
 
-{% if not button.isEmpty() %}
-    <a {{ attr(attributes.toArray()) }}>
-        {% if icon|length %}
-            <span class="{{ iconPosition == 'left' ? 'pl-2' : 'pr-2' }} flex-1">
-        {% endif %}
-            {{ button.getText() }}
-        {% if icon|length %}
-            </span>
-        {% endif %}
+<a {{ attr(attributes.toArray()) }}>
+    {% if icon|length %}
+        <span class="{{ iconPosition == 'left' ? 'pl-2' : 'pr-2' }} flex-1">
+    {% endif %}
+        {{ button.getText() }}
+    {% if icon|length %}
+        </span>
+    {% endif %}
 
-        {% if icon|length %}
-            {% set iconClass = buttonColor in ['blue-800', 'white'] and buttonType == 'link' ? 'text-blue-500' %}
-            {{ svg(icon.path)|attr({
-                class: 'h-5 w-5 ' ~ iconClass
-            }) }}
-        {% endif %}
+    {% if icon|length %}
+        {% set iconClass = buttonColor in ['blue-800', 'white'] and buttonType == 'link' ? 'text-blue-500' %}
+        {{ svg(icon.path)|attr({
+            class: 'h-5 w-5 ' ~ iconClass
+        }) }}
+    {% endif %}
 
-        {% if button.getText()|lower in ["read more", "see more", "learn more", "click here"] %}
-            <span class="sr-only"> {{ "about this"|t }}</span>
-        {% endif %}
-    </a>
+    {% if button.getText()|lower in ["read more", "see more", "learn more", "click here"] %}
+        <span class="sr-only"> {{ "about this"|t }}</span>
+    {% endif %}
+</a>
 {% endif %}
