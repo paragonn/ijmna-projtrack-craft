@@ -5,11 +5,7 @@ name: 'Animation Offset'
 searchable: false
 settings:
   cachedOptions: true
-  element: null
-  genError: null
-  json: ''
   template: _/sdf/animationOffset.json
-  templateData: null
 translationKeyFormat: null
 translationMethod: none
-type: amici\SuperDynamicFields\fields\SueprDynamicDropdownField
+type: amici\SuperDynamicFields\fields\SuperDynamicDropdownField

@@ -115,7 +115,7 @@
 }) }}" {{ contentAnimation|raw }}>
 {% endif %}
     {{ render.createButton({
-        button: button.button,
+        button: button.button.first(),
         buttonId: button.getId(),
         buttonType: button.buttonType.getValue()|default(defaultButtonType|length ? defaultButtonType : "button"),
         buttonColor: button.buttonColor.label|default(backgroundColorLabel in ['blue-700', 'blue-800'] ? 'white' : 'blue-800'),

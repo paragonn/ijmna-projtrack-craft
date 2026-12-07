@@ -4,8 +4,41 @@ instructions: null
 name: 'Margin Style'
 searchable: false
 settings:
-  displayAsGraphic: true
-  displayFullwidth: null
+  appearance:
+    __assoc__:
+      -
+        - showLabels
+        - '0'
+      -
+        - labelTooltips
+        - '1'
+      -
+        - size
+        - default
+      -
+        - textColor
+        - ''
+      -
+        - backgroundColor
+        - ''
+      -
+        - borderColor
+        - ''
+      -
+        - selectionColor
+        - ''
+      -
+        - borderWidth
+        - ''
+      -
+        - radius
+        - ''
+  columns: 2
+  customOptions: false
+  iconSize: medium
+  imageFit: contain
+  imageSize: auto
+  optionSource: local
   options:
     -
       __assoc__:
@@ -13,40 +46,93 @@ settings:
           - label
           - Normal
         -
-          - showLabel
-          - ''
-        -
           - value
           - normal
         -
-          - imageUrl
-          - /images/buttonBox/marginStyle/normal.png
+          - description
+          - ''
         -
-          - imageAlign
-          - left
+          - visualType
+          - image
+        -
+          - icon
+          - ''
+        -
+          - imageUrl
+          - '@buttonboxImages/marginStyle/normal.png'
+        -
+          - imageAlt
+          - Normal
+        -
+          - surfaceValue
+          - ''
+        -
+          - surfaceSecondary
+          - ''
+        -
+          - surfaceAngle
+          - ''
+        -
+          - category
+          - ''
+        -
+          - explanation
+          - ''
         -
           - default
           - '1'
+        -
+          - disabled
+          - ''
     -
       __assoc__:
         -
           - label
           - Staggered
         -
-          - showLabel
-          - ''
-        -
           - value
           - staggered
         -
-          - imageUrl
-          - /images/buttonBox/marginStyle/staggered.png
+          - description
+          - ''
         -
-          - imageAlign
-          - left
+          - visualType
+          - image
+        -
+          - icon
+          - ''
+        -
+          - imageUrl
+          - '@buttonboxImages/marginStyle/staggered.png'
+        -
+          - imageAlt
+          - Staggered
+        -
+          - surfaceValue
+          - ''
+        -
+          - surfaceSecondary
+          - ''
+        -
+          - surfaceAngle
+          - ''
+        -
+          - category
+          - ''
+        -
+          - explanation
+          - ''
         -
           - default
           - ''
+        -
+          - disabled
+          - ''
+  presentation: card
+  projectSet: null
+  showClearButton: false
+tip: null
 translationKeyFormat: null
 translationMethod: none
-type: verbb\buttonbox\fields\Buttons
+type: verbb\buttonbox\fields\VisualChoice
+warning: null

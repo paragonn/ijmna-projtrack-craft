@@ -1,0 +1,196 @@
+_ijm-project-tracker-custom-plugin:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.0.0
+buttonbox:
+  edition: standard
+  enabled: true
+  schemaVersion: 3.1.0
+  settings:
+    iconsPath: '@webroot/buttonbox/icons/'
+    imagesPath: '@webroot/images/buttonBox/'
+ckeditor:
+  edition: standard
+  enabled: true
+  schemaVersion: 5.6.0.0
+cloudflare:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.0.1
+  settings:
+    apiKey: null
+    apiToken: USk3LPMuoV6z1VSKyizIsP-QBEqXLDuJbnFV2KMB
+    authType: token
+    email: null
+    purgeElements:
+      - craft\elements\Asset
+      - craft\elements\Category
+      - craft\elements\Entry
+    userServiceKey: ''
+    zone: 0cdd48133f3329ccea70446de6285439
+    zoneName: ijmtracker.org
+cloudflare-r2:
+  edition: standard
+  enabled: true
+  schemaVersion: '1.0'
+colour-swatches:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.4.3
+craft-range-slider:
+  edition: standard
+  enabled: true
+  licenseKey: XTK8R84UVOIS7OAIWIRR2JG3
+  schemaVersion: 1.0.0
+icon-picker:
+  edition: standard
+  enabled: true
+  licenseKey: K92IKU3RM8LPX6SIY0BGAD2Y
+  schemaVersion: 1.2.3
+  settings:
+    enableCache: true
+    iconItemSize: 32
+    iconItemSizeLarge: 40
+    iconItemWrapperSize: 56
+    iconItemWrapperSizeLarge: 72
+    iconSetsPath: '@webroot/icons/'
+    iconSetsUrl: '@web/icons/'
+    redactorFieldHandle: ''
+imager-x-do-spaces-driver:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.0.0
+keychain:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.0.1
+minify:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.0.0
+mix:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.0.0
+nocache:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.0.0
+oembed:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.0.1
+postmark:
+  edition: standard
+  enabled: true
+  schemaVersion: 2.0.1
+saml-sp:
+  edition: standard
+  enabled: true
+  licenseKey: YTKZ506RHWUCO2P2AHUNP4O7
+  schemaVersion: 2.1.0
+  settings:
+    autoCreateGroups: true
+    createUser: true
+    enableCpLoginButtons: true
+    enableUsers: true
+    encodeRelayState: true
+    endpointPrefix: sso
+    entityId: $SSO_ENTITY_ID
+    groupAttributeNames:
+      - groups
+    mergeExistingGroups: true
+    mergeLocalUsers: true
+    nameIdAttributeOverride: null
+    relayStateOverrideParam: RelayState
+    requireAssertionToBeSigned: true
+    requireResponseToBeSigned: false
+    responseAttributeMap:
+      __assoc__:
+        -
+          - 'http://schemas.xmlsoap.org/ws/2005/05/identity/claims/emailaddress'
+          - email
+        -
+          - 'http://schemas.xmlsoap.org/ws/2005/05/identity/claims/givenname'
+          - firstName
+        -
+          - 'http://schemas.xmlsoap.org/ws/2005/05/identity/claims/surname'
+          - lastName
+        -
+          - email
+          - email
+        -
+          - firstName
+          - firstName
+        -
+          - lastName
+          - lastName
+    signAuthnRequest: true
+    sloDestroySpecifiedSessions: false
+    syncGroups: true
+    wantsSignedAssertions: true
+seomatic:
+  edition: standard
+  enabled: true
+  licenseKey: MM9T4KW8F4JJN4FVAEDW37MZ
+  schemaVersion: 3.0.13
+  settings:
+    addHrefLang: true
+    addPaginatedHreflang: true
+    addXDefaultHrefLang: true
+    alwaysIncludeCanonicalUrls: false
+    cpTitlePrefix: '⚙ '
+    cspNonce: ''
+    cspScriptSrcPolicies:
+      -
+        __assoc__:
+          -
+            - policy
+            - "'self'"
+    devModeCpTitlePrefix: '&#x1f6a7;⚙ '
+    devModeTitlePrefix: ''
+    displayAnalysisSidebar: true
+    displayPreviewSidebar: true
+    enableDebugToolbarPanel: true
+    enableJsonLdEndpoint: false
+    enableMetaContainerEndpoint: false
+    enableSeoFileLinkEndpoint: false
+    environment: live
+    excludeNonCanonicalUrls: false
+    generatorEnabled: false
+    headersEnabled: false
+    includeHomepageInBreadcrumbs: true
+    lowercaseCanonicalUrl: true
+    manuallySetEnvironment: false
+    maxDescriptionLength: 155
+    maxTitleLength: 70
+    metaCacheDuration: 0
+    pluginName: SEOmatic
+    regenerateSitemapsAutomatically: true
+    renderEnabled: true
+    separatorChar: '|'
+    sidebarDisplayPreviewTypes:
+      - google
+      - twitter
+      - facebook
+    siteGroupsSeparate: true
+    siteUrlOverride: ''
+    sitemapsEnabled: false
+    socialMediaPreviewTarget: true
+    submitSitemaps: true
+    truncateDescriptionTags: true
+    truncateTitleTags: true
+    xDefaultSite: 0
+simplemap:
+  edition: lite
+  enabled: true
+  schemaVersion: 3.4.2
+super-dynamic-fields:
+  edition: standard
+  enabled: true
+  licenseKey: MZE883HWLAI6YMOU1JFLIX72
+  schemaVersion: 5.1.0
+twig-perversion:
+  edition: standard
+  enabled: true
+  schemaVersion: 1.0.0
