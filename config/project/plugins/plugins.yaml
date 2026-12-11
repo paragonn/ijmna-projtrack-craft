@@ -5,7 +5,7 @@ _ijm-project-tracker-custom-plugin:
 buttonbox:
   edition: standard
   enabled: true
-  schemaVersion: 3.1.0
+  schemaVersion: 3.1.1
   settings:
     iconsPath: '@webroot/buttonbox/icons/'
     imagesPath: '@webroot/images/buttonBox/'
