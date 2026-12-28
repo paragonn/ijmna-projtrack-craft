@@ -4,7 +4,7 @@
         "Read more about it at https://getcomposer.org/doc/01-basic-usage.md#installing-dependencies",
         "This file is @generated automatically"
     ],
-    "content-hash": "dad3982deb41b081c3804dc97f68a38d",
+    "content-hash": "2063df49880596ac3a23d37371c6e169",
     "packages": [
         {
             "name": "amici/craft-super-dynamic-fields",
@@ -7995,11 +7995,11 @@
         },
         {
             "name": "nystudio107/craft-seomatic",
-            "version": "5.1.25",
+            "version": "5.1.26",
             "dist": {
                 "type": "zip",
-                "url": "https://api.github.com/repos/nystudio107/craft-seomatic/zipball/2ff4dd70203be9d5cb410c6f969269ca04d9f803",
-                "reference": "2ff4dd70203be9d5cb410c6f969269ca04d9f803",
+                "url": "https://api.github.com/repos/nystudio107/craft-seomatic/zipball/9e3ffd7c3317adaa5b4ba73220a227de22b158ed",
+                "reference": "9e3ffd7c3317adaa5b4ba73220a227de22b158ed",
                 "shasum": ""
             },
             "require": {
@@ -8052,8 +8052,8 @@
                 "issues": "https://nystudio107.com/plugins/seomatic/support",
                 "source": "https://github.com/nystudio107/craft-seomatic"
             },
-            "time": "2026-11-27T17:41:10+00:00",
-            "published-time": "2026-11-27T17:41:19+00:00"
+            "time": "2026-12-27T22:27:09+00:00",
+            "published-time": "2026-12-27T22:27:21+00:00"
         },
         {
             "name": "nystudio107/craft-twig-sandbox",
